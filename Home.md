@@ -4,7 +4,7 @@ Check our [repository home page](https://github.com/marceloavf/digitalocean-tool
 ## 📟 &nbsp; Install the extension to your account
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=marcelo-formentao.digitalocean-tools).
 
-## 👀 &nbsp; Prerelease channel
+## 🔔 &nbsp; Prerelease channel
 Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](https://github.com/sandorfr) of course). If you are interested or want to contribute, you can ask us the access of the private prerelease extension to install it to your account. By definition, this prerelease extension could introduce breaking changes, or could be very unstable, so it is not recommended to use it for your builds and releases, but only for testing purposes.
 
 ## 🔎 &nbsp; How-to's
@@ -14,5 +14,5 @@ Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](h
 ## 🚧 &nbsp; Known Issues
 Please refer to our [wiki page](https://github.com/marceloavf/digitalocean-tools-vsts/wiki/Known-Issues)
 
-## 📄 &nbsp; Release Notes
+## 📢 &nbsp; Release Notes
 Please refer to our [release page on Github](https://github.com/marceloavf/digitalocean-tools-vsts/releases)
