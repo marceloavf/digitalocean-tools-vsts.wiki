@@ -7,5 +7,5 @@
 
 Semantic Version Filter Options:
 
-- **Enable:** Allow to filter based on [semantic version](https://semver.org/), avoiding newest versions from being dleted of the bucket prefix.
+- **Enable:** Allow to filter based on [semantic version](https://semver.org/), avoiding newest versions from being deleted of the bucket prefix.
 - **How many versions to keep:** Specify how many versions to keep in the bucket, it will avoid deleting the newest ones.
