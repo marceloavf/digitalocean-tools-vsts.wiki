@@ -1,4 +1,4 @@
-## 📟 &nbsp; Options include
+## 📟 &nbsp; Options included
 - **DigitalOcean Connection:** Set the service endpoint for your connection. It's based on AWS configuration (only Access Key ID and Secret Key ID is required).
 - **DigitalOcean Region:** The DigitalOcean datacenter region code containing the Spaces resource(s), e.g. nyc3, ams3, sgp1, etc.
 - **Bucket Name:** The name of the bucket where the content will be deleted.
