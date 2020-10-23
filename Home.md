@@ -9,7 +9,6 @@ Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](h
 
 ## 🔎 &nbsp; How-to's
 - [Report an issue](https://github.com/marceloavf/digitalocean-tools-vsts/wiki/How-to-Report-an-issue)
-- [Use DigitalOcean Spaces Upload](https://github.com/marceloavf/digitalocean-tools-vsts/wiki/DigitalOcean-Spaces-Upload)
 
 ## 🚧 &nbsp; Known Issues
 Please refer to our [wiki page](https://github.com/marceloavf/digitalocean-tools-vsts/wiki/Known-Issues)
